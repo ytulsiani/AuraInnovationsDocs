@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-R-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA Innovations - Character Access</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Using Inter font, which is a clean default */
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            min-height: 100vh;
+        }
+        /* Printing styles */
+        @media print {
+            .character-card {
+                page-break-before: always;
+            }
+            body {
+                background-color: #ffffff;
+            }
+            #login-container {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-4 flex items-center justify-center">
+
+    <!-- Login Container -->
+    <div id="login-container" class="max-w-lg w-full mx-auto">
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="bg-indigo-700 p-6">
+                <h1 class="text-3xl font-semibold text-white text-center">AURA Innovations</h1>
+                <h2 class="text-sm font-light text-indigo-200 text-center uppercase tracking-wider mt-1">
+                    Character Access Portal
+                </h2>
+            </div>
+            <div class="p-8 space-y-6">
+                <div>
+                    <label for="secret-phrase" class="block text-sm font-medium text-gray-700">Secret Phrase</label>
+                    <input type="text" id="secret-phrase" autocomplete="off" class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm" placeholder="Enter your assigned phrase">
+                    <p id="error-message" class="text-red-600 text-sm mt-2"></p>
+                </div>
+                <button id="reveal-button" onclick="revealCard()" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                    Reveal Card
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card Display Area -->
+    <!-- The revealed card will be injected here -->
+    <div id="card-display-container" class="flex-col flex items-center justify-center"></div>
+
+    <script>
+        // This function is async to handle the network request
+        async function revealCard() {
+            const phraseInput = document.getElementById('secret-phrase');
+            const phrase = phraseInput.value;
+            const errorMsg = document.getElementById('error-message');
+            const button = document.getElementById('reveal-button');
+
+            if (phrase === "") {
+                 errorMsg.innerText = 'Please enter a phrase.';
+                 return;
+            }
+
+            // --- Server Logic ---
+
+            // 1. Show a loading state
+            errorMsg.innerText = '';
+            button.disabled = true;
+            button.innerText = 'Checking...';
+
+            try {
+                // 2. Send the phrase to the server
+                // This endpoint will be served by our Spark Java app
+                const response = await fetch('/api/get-card', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ phrase: phrase }),
+                });
+
+                if (response.ok) {
+                    // 3. If successful, get the HTML for the card
+                    const cardHtml = await response.text();
+
+                    // Hide login form
+                    document.getElementById('login-container').style.display = 'none';
+                    
+                    // Show card
+                    document.getElementById('card-display-container').innerHTML = cardHtml;
+
+
+                } else {
+                    // 4. If not found or error, show a message
+                    errorMsg.innerText = 'Invalid phrase. Please check and try again.';
+                    button.disabled = false;
+                    button.innerText = 'Reveal Card';
+                }
+            } catch (error) {
+                // 5. Handle network errors
+                console.error('Error fetching card:', error);
+                errorMsg.innerText = 'Could not connect to server. Please try again later.';
+                button.disabled = false;
+                button.innerText = 'Reveal Card';
+            }
+        }
+
+        // Allow pressing Enter to submit
+        document.getElementById('secret-phrase').addEventListener('keyup', function(event) {
+            if (event.key === 'Enter') {
+                event.preventDefault();
+                revealCard();
+            }
+        });
+    </script>
+</body>
+</html>
+
+

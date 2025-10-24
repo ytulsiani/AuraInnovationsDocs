@@ -1,0 +1,319 @@
+{
+  "breadboard": {
+    "name": "JACK HERTZ",
+    "title": "Hardware Engineer",
+    "alignment": "Loyalist",
+    "bio": "Hardware lead at AURA Innovations. You murdered Aris Thorne earlier tonight with the help of neuroscientist Dr. Sarah Bellum.",
+    "moreInfo": "You and Sarah stole the proprietary AURA neuro-sync chip and modified the neural implant to shock Aris Throne. It was activated by you with an audio device in the server room at 6:49 PM. Sarah set up a diversion in the kitchen with a smoke bomb. The server room video feed was replaced.",
+    "journalistStatement": "“Aris and I went to school together and graduated together.”",
+    "tick": "Constantly cleans his glasses. Often dismisses theories by saying, <span class=\"font-semibold\">\"That's not logical,\"</span> or <span class=\"font-semibold\">\"It's a software problem.\"</span>",
+    "primaryObjective": "Protect yourself and Dr. Sarah from being accused of the murder of Aris Thorne.",
+    "startingKnowledge": {
+      "title": "Dirt on others:",
+      "bullets": [
+        "You are on of a few employees with an L3 Badge",
+        "Anna was caught stealing laptops.",
+        "Mora added a limiter to AURA recently.",
+        "Les has been trying to hack AURA.",
+        "Nola’s code resembles Aris’s; she’s been job hunting."
+      ]
+    },
+    "secretsAtRisk": [
+      "AQL Q3 (you accessed server room between 6 pm  and 7 pm).",
+      "AQL Q10 (wiped logs by L3; Sarah not L3) narrows suspicion to L3s (including you).",
+      "Ken knows you lied about college."
+    ],
+    "relationships": [
+      {
+        "type": "Ally",
+        "text": "You publically work closely with other company loyalists - Div, Abby, Mora, and Ty."
+      },
+      {
+        "type": "Ally",
+        "text": "Dr. Sarah Bellum"
+      }
+    ]
+  },
+  "memory": {
+    "name": "DR. SARAH BELLUM",
+    "title": "Neuroscientist",
+    "alignment": "Cabal",
+    "bio": "You are the neuroscientist at AURA Innovations. You helped Jack Hertz murder Aris Thorne earlier tonight.",
+    "moreInfo": "You and Jack stole the proprietary AURA neuro-sync chip and modified the neural implant to shock Aris Throne. It was activated Jack with an audio device in the server room at 6:49 PM. You set up a diversion in the kitchen with a smoke bomb. The server room video feed was replaced.",
+    "tick": "When a player gives an alibi or recounts an event, she must ask thoughtfully, <span class=\"font-semibold\">\"Is that a memory, or a reconstruction?\"</span>",
+    "primaryObjective": "Protect yourself and Jack from being accused of the murder of Aris Thorne.",
+    "startingKnowledge": {
+      "bullets": [
+        "You know Nola was in the server room right before Jack murdered Aris; only Nola entered that night.",
+        "You modified surveillance to place Les in the server room at the time of murder."
+      ]
+    },
+    "secretsAtRisk": [
+      "AQL Q6 (weapon via modified audio device; designed by you).",
+      "AQL Q4 (camera tamper) can expose your camera manipulation."
+    ],
+    "relationships": [
+      {
+        "type": "Ally",
+        "text": "Jack Hertz"
+      },
+      {
+        "type": "Allies",
+        "text": "Other insurgents - Les, Nola, and Dr. Lysis"
+      }
+    ]
+  },
+  "antonio": {
+    "name": "KEN LOCKE",
+    "title": "Head of Security",
+    "alignment": "Unaligned",
+    "bio": "Head of security ensuring physical and harware security for the company resources.",
+    "journalistStatement": "“AURA Innovations is a secure company.”",
+    "tick": "Stands with his arms crossed, often near the main door. When someone reveals a secret or finds a clue, he must mutter, <span class=\"font-semibold\">\"That's a security breach.\"</span>",
+    "primaryObjective": "Publicly expose the murderer.",
+    "secondaryObjective": "Secretly record and collect employee passphrases undetected (aim to get at least 6). You fail “undetected” if someone publicly accuses you of recording them.",
+    "startingKnowledge": {
+      "bullets": [
+        "You blocked many unauthorized access attempts on company resources tonight.",
+        "You know Aris has been paying for online reviews. You have the payment sheet.",
+        "Jack Hertz lied about attending college.",
+        "Level-3 security access badges: Jack Hertz, Nola Pointer, Dr. Anna Lysis."
+      ]
+    }
+  },
+  "elaborate": {
+    "name": "HOLLY SCOOP",
+    "title": "Investigative Journalist",
+    "alignment": "Unaligned",
+    "bio": "Ambitious reporter trying to make a name for yourself. You've landed yourself in the middle of a story that can take you to the next level.",
+    "tick": "Must be writing in her notepad constantly. When someone says something juicy, she must stop writing, look up, and say, <span class=\"font-semibold\">\"Interesting. Elaborate.\"</span>",
+    "primaryObjective": "Find and publish the murderer.",
+    "secondaryObjective": "Publish three true items selected from the Journalist statements.",
+    "startingKnowledge": {
+      "bullets": [
+        "You snuck into the party.",
+        "Everyone has a statement for you. Collect the statements and determine the truth from the fiction."
+      ]
+    },
+    "relationships": [
+      {
+        "type": "Allies",
+        "text": "Everyone. You may have snuck in, but you're a crutial link that can bridge the gap between the the loyalists and the insurgents. Use your floating alignment as leverage to determine the truth and to break the story on the murderer."
+      }
+    ]
+  },
+  "insignificant": {
+    "name": "DR. ANNA LYSIS",
+    "title": "Lead Researcher",
+    "alignment": "Insurgent",
+    "bio": "Research lead; practical and blunt.",
+    "journalistStatement": "“I was Aris’s only friend, I’m gonna miss him.”",
+    "tick": "When hearing a claim made without hard evidence, she must dismiss it with the phrase: <span class=\"font-semibold\">\"Statistically insignificant.\"</span>",
+    "primaryObjective": "Clear suspicion by exposing the murderer.",
+    "secondaryObjective": "Hide that you’ve been stealing expensive laptops.",
+    "startingKnowledge": {
+      "bullets": [
+        "You've been stealing company laptops."
+      ]
+    },
+    "secretsAtRisk": [
+      "Jack saw you stealing laptops",
+      "7th AQL"
+    ],
+    "relationships": [
+      {
+        "type": "Allies",
+        "text": "Other insurgents - Les, Nola, and Dr. Bellum"
+      },
+      {
+        "type": "Allies",
+        "text": "Mora (shared critiques of Aris)."
+      },
+      {
+        "type": "Rivals",
+        "text": "Jack (knows secrets), Ken"
+      }
+    ]
+  },
+  "memcache": {
+    "name": "NOLA POINTER",
+    "title": "Junior Coder",
+    "alignment": "Insurgent",
+    "bio": "Young coder under pressure.",
+    "journalistStatement": "“I wrote the code for the neural implant at AURA Innovations.”",
+    "tick": "Mutters technical jargon to herself. Must frequently apply a software solution to a real-world problem with, <span class=\"font-semibold\">\"I bet a cache would have stopped this.\"</span>",
+    "primaryObjective": "Clear suspicion by exposing the murderer.",
+    "secondaryObjective": "Build reputation as an expert without exposing your track record.",
+    "startingKnowledge": {
+      "bullets": [
+        "Aris put you on a performance improvement plan (PIP) earlier today; deploy failure at 6:02 PM required a manual restart (you went to server room).",
+        "Found Aris’s unlocked laptop in living room; copied his code.",
+        "Forced to work with Ty on DoD, but you are ethnically against this."
+      ]
+    },
+    "secretsAtRisk": [
+      "Your stealing will come up in the 5th and 7th AQL."
+    ],
+    "relationships": [
+      {
+        "type": "Allies",
+        "text": "Other insurgents - Les, Dr. Lysis, and Dr. Bellum"
+      },
+      {
+        "type": "Allies",
+        "text": "Abby (invited you unofficially), possibly Ty (shared secret)."
+      }
+    ]
+  },
+  "business": {
+    "name": "LES PROFIT",
+    "title": "CEO of Laura Innovations",
+    "alignment": "Insurgent",
+    "bio": "Rival CEO at LAURA Innovations “just here to network.”",
+    "journalistStatement": "“I was invited to this party like everyone else.”",
+    "tick": "Has a wide, insincere smile that never quite reaches his eyes. When he agrees with someone, he says, <span class=\"font-semibold\">\"I like the way you do business.\"</span>",
+    "primaryObjective": "Clear suspicion by exposing the murderer.",
+    "secondaryObjective": "Avoid Ken learning you initiated a balcony data transfer.",
+    "startingKnowledge": {
+      "bullets": [
+        "You snuck in; tried to exfiltrate data via encrypted tablet on balcony."
+      ]
+    },
+    "secretsAtRisk": [
+      "Your hacking will come up in the 2nd AQL."
+    ],
+    "relationships": [
+      {
+        "type": "Allies",
+        "text": "Other insurgents - Nola, Dr. Lysis, and Dr. Bellum"
+      },
+      {
+        "type": "Allies",
+        "text": "Anyone anti-AURA narrative."
+      },
+      {
+        "type": "Rivals",
+        "text": "Ken, Ty"
+      }
+    ]
+  },
+  "intent": {
+    "name": "MORA LEE",
+    "title": "AI Ethicist",
+    "alignment": "Loyalist",
+    "bio": "Ethics lead keeping AURA safe.",
+    "journalistStatement": "“I’ve never written code in my life before.”",
+    "tick": "When a damning fact is revealed, she attempts to shift focus from the action to the motive by asking, <span class=\"font-semibold\">\"But what was the intent?\"</span>",
+    "primaryObjective": "Publicly expose the murderer.",
+    "secondaryObjective": "Hide the backdoor/limiter you added.",
+    "startingKnowledge": {
+      "bullets": [
+        "You and Dr. Anna often criticized Aris, but you’re upset about his death now."
+      ]
+    },
+    "secretsAtRisk": [
+      "Your backdoor will come up in the 7th and 8th AQL."
+    ],
+    "relationships": [
+      {
+        "type": "Ally",
+        "text": "You work closely with other company loyalists - Ty, Div, Abby, and Jack."
+      },
+      {
+        "type": "Ally",
+        "text": "Anna (shared gripe)"
+      },
+      {
+        "type": "Rivalries",
+        "text": "People downplaying Aris’s value."
+      }
+    ]
+  },
+  "figma": {
+    "name": "ABBY TEST",
+    "title": "UX Designer",
+    "alignment": "Loyalist",
+    "bio": "Lead UX Designer at AURA Innovations. You designed the entire UX of AURA. You were a close friend of Aris.",
+    "journalistStatement": "“I was Aris’s only friend.”",
+    "tick": "When hearing a confusing theory or plan, she must shake her head and say, <span class=\"font-semibold\">\"This isn't intuitive.\"</span>",
+    "primaryObjective": "Publicly expose the murderer.",
+    "secondaryObjective": "Hide disagreement with Aris about direction of AURA.",
+    "startingKnowledge": {
+      "bullets": [
+        "You were Aris’s closest friend; there was a private disagreement earlier."
+      ]
+    },
+    "relationships": [
+      {
+        "type": "Ally",
+        "text": "You work closely with other company loyalists - Ty, Div, Mora, and Jack."
+      },
+      {
+        "type": "Allies",
+        "text": "Nola (you invited her unofficially)"
+      },
+      {
+        "type": "Rivalries",
+        "text": "People downplaying Aris’s value."
+      }
+    ]
+  },
+  "timeismoney": {
+    "name": "DIV DEND",
+    "title": "Venture Capitalist",
+    "alignment": "Loyalist",
+    "bio": "Primary Venture Capitalist of AURA Innovations.",
+    "journalistStatement": "“We’re not here to make money… Enjoy it babes.”",
+    "tick": "Checks her very expensive watch frequently. Must often sigh and say, <span class=\"font-semibold\">\"Time is money, people.\"</span>",
+    "primaryObjective": "Publicly expose the murderer.",
+    "secondaryObjective": "Keep unstable finances hidden.",
+    "startingKnowledge": {
+      "bullets": [
+        "Company is out of money; berry expense was a big line item due to Aris."
+      ]
+    },
+    "secretsAtRisk": [
+      "The company's financial status will come up in the 4th AQL."
+    ],
+    "relationships": [
+      {
+        "type": "Ally",
+        "text": "You work closely with other company loyalists - Ty, Abby, Mora, and Jack."
+      },
+      {
+        "type": "Rivalries",
+        "text": "People downplaying Aris’s value."
+      }
+    ]
+  },
+  "shareholders": {
+    "name": "TY KUHN",
+    "title": "CEO of AURA Innovations",
+    "alignment": "Loyalist",
+    "bio": "CEO trying to steady the ship.",
+    "journalistStatement": "“AURA Innovations has never been more financially stable.”",
+    "tick": "Paces while on his phone. Often starts sentences with, <span class=\"font-semibold\">\"Let's circle back on that...\"</span> or ends a debate with, <span class=\"font-semibold\">\"Think of the shareholders.\"</span>",
+    "primaryObjective": "Publicly expose the murderer.",
+    "secondaryObjective": "Keep the DoD negotiation secret.",
+    "startingKnowledge": {
+      "bullets": [
+        "Guest list; AURA Innovations is out of money; AURA is in the final stages of a contract with the DoD to sell their neural implants for war.",
+        "You've forced Nola Pointer into working on the DoD contract, but she resents you for it and is morally against the econtract."
+      ]
+    },
+    "secretsAtRisk": [
+      "DoD contract will come up in the 5th AQL."
+    ],
+    "relationships": [
+      {
+        "type": "Ally",
+        "text": "You work closely with other company loyalists - Div, Abby, Mora, and Jack."
+      },
+      {
+        "type": "Rivalries",
+        "text": "People downplaying Aris’s value."
+      }
+    ]
+  }
+}
+
